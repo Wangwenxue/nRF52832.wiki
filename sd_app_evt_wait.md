@@ -1,0 +1,1 @@
+https://devzone.nordicsemi.com/question/16515/sd_app_evt_wait/ 
