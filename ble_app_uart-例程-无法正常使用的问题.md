@@ -7,6 +7,7 @@
 4）PC端波特率为38400
 
 `static void uart_init(void)
+
 {
     uint32_t                     err_code;
     const app_uart_comm_params_t comm_params =
@@ -18,4 +19,5 @@
         APP_UART_FLOW_CONTROL_ENABLED,
         false,
         UART_BAUDRATE_BAUDRATE_Baud38400
-    };`
+    };
+`
