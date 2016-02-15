@@ -1,0 +1,1 @@
+https://devzone.nordicsemi.com/question/60611/nrf52-freertos-using-the-s132-softdevice/
