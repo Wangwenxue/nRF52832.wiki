@@ -1,0 +1,1 @@
+https://devzone.nordicsemi.com/question/699/how-to-determine-tx-power-level-value/ 
